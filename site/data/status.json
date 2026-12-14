@@ -1,6 +1,11 @@
 {
  "runs": [
   {
+   "t": "2026-12-14T08:38+00:00",
+   "calls": 0,
+   "points": 154
+  },
+  {
    "t": "2026-12-14T02:36+00:00",
    "calls": 933,
    "points": 154
@@ -294,51 +299,18 @@
    "t": "2026-11-23T12:24+00:00",
    "calls": 0,
    "points": 154
-  },
-  {
-   "t": "2026-11-23T00:24+00:00",
-   "calls": 933,
-   "points": 154
   }
  ],
  "last": {
-  "started": "2026-12-14T02:31+00:00",
+  "started": "2026-12-14T08:38+00:00",
   "network_complete": true,
   "points": 154,
-  "daily": "fetched",
+  "daily": "reused",
   "backfill": {
    "flood_chunks": 0,
    "wx_chunks": 0,
    "complete_years_flood": 15.0,
    "complete_years_wx": 15.0
-  },
-  "trained": {
-   "trained": "2026-12-14T02:34+00:00",
-   "train_years": "2012-2020",
-   "test_years": "2021-2026",
-   "points": 154,
-   "history_avg": 15.0,
-   "features": [
-    "r0",
-    "r1",
-    "r3",
-    "r7",
-    "r14",
-    "d1",
-    "d7",
-    "max30",
-    "doy_s",
-    "doy_c",
-    "nb_r0",
-    "nb_d7",
-    "rain30",
-    "rain7",
-    "w0",
-    "wmax7",
-    "warn_over_watch",
-    "severe_over_warn"
-   ],
-   "calibration_year": 2020
   },
   "levels": {
    "0": 154,
@@ -363,8 +335,8 @@
    2025,
    2026
   ],
-  "api_calls_used": 933,
-  "finished": "2026-12-14T02:36+00:00"
+  "api_calls_used": 0,
+  "finished": "2026-12-14T08:38+00:00"
  },
  "badge": {
   "schemaVersion": 1,
