@@ -1,6 +1,11 @@
 {
  "runs": [
   {
+   "t": "2027-01-01T10:56+00:00",
+   "calls": 0,
+   "points": 154
+  },
+  {
    "t": "2027-01-01T00:50+00:00",
    "calls": 0,
    "points": 154
@@ -294,17 +299,12 @@
    "t": "2026-12-13T03:02+00:00",
    "calls": 933,
    "points": 154
-  },
-  {
-   "t": "2026-12-12T18:00+00:00",
-   "calls": 0,
-   "points": 154
   }
  ],
  "last": {
-  "started": "2027-01-01T00:50+00:00",
+  "started": "2027-01-01T10:56+00:00",
   "error": "HTTPError('400 Client Error: Bad Request for url: https://flood-api.open-meteo.com/v1/flood?latitude=8.669%2C8.416%2C8.058%2C7.790%2C7.408%2C7.140%2C6.802%2C6.541%2C9.388%2C9.249&longitude=3.592%2C3.712%2C3.691%2C3.655%2C3.479%2C3.276%2C3.311%2C3.360%2C12.820%2C12.478&daily=river_discharge&start_date=2027-01-01&end_date=2026-12-31')",
-  "finished": "2027-01-01T00:50+00:00",
+  "finished": "2027-01-01T10:56+00:00",
   "points": 154,
   "api_calls_used": 0
  },
