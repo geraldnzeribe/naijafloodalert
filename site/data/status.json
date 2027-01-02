@@ -1,6 +1,11 @@
 {
  "runs": [
   {
+   "t": "2027-01-02T00:51+00:00",
+   "calls": 1087,
+   "points": 154
+  },
+  {
    "t": "2027-01-01T18:54+00:00",
    "calls": 0,
    "points": 154
@@ -294,24 +299,50 @@
    "t": "2026-12-13T17:29+00:00",
    "calls": 0,
    "points": 154
-  },
-  {
-   "t": "2026-12-13T07:59+00:00",
-   "calls": 0,
-   "points": 154
   }
  ],
  "last": {
-  "started": "2027-01-01T18:54+00:00",
-  "error": "HTTPError('400 Client Error: Bad Request for url: https://flood-api.open-meteo.com/v1/flood?latitude=8.669%2C8.416%2C8.058%2C7.790%2C7.408%2C7.140%2C6.802%2C6.541%2C9.388%2C9.249&longitude=3.592%2C3.712%2C3.691%2C3.655%2C3.479%2C3.276%2C3.311%2C3.360%2C12.820%2C12.478&daily=river_discharge&start_date=2027-01-01&end_date=2026-12-31')",
-  "finished": "2027-01-01T18:54+00:00",
+  "started": "2027-01-02T00:48+00:00",
+  "network_complete": true,
   "points": 154,
-  "api_calls_used": 0
+  "daily": "fetched",
+  "backfill": {
+   "flood_chunks": 16,
+   "wx_chunks": 0,
+   "complete_years_flood": 16.0,
+   "complete_years_wx": 15.0
+  },
+  "levels": {
+   "0": 154,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "history_years": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "api_calls_used": 1087,
+  "finished": "2027-01-02T00:51+00:00"
  },
  "badge": {
   "schemaVersion": 1,
   "label": "data updated",
-  "message": "2027-01-01",
+  "message": "2027-01-02",
   "color": "1565c0"
  }
 }
