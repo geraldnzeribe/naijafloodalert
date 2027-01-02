@@ -1,6 +1,11 @@
 {
  "runs": [
   {
+   "t": "2027-01-02T10:13+00:00",
+   "calls": 0,
+   "points": 154
+  },
+  {
    "t": "2027-01-02T00:51+00:00",
    "calls": 1087,
    "points": 154
@@ -294,20 +299,15 @@
    "t": "2026-12-14T02:36+00:00",
    "calls": 933,
    "points": 154
-  },
-  {
-   "t": "2026-12-13T17:29+00:00",
-   "calls": 0,
-   "points": 154
   }
  ],
  "last": {
-  "started": "2027-01-02T00:48+00:00",
+  "started": "2027-01-02T10:13+00:00",
   "network_complete": true,
   "points": 154,
-  "daily": "fetched",
+  "daily": "reused",
   "backfill": {
-   "flood_chunks": 16,
+   "flood_chunks": 0,
    "wx_chunks": 0,
    "complete_years_flood": 16.0,
    "complete_years_wx": 15.0
@@ -336,8 +336,8 @@
    2026,
    2027
   ],
-  "api_calls_used": 1087,
-  "finished": "2027-01-02T00:51+00:00"
+  "api_calls_used": 0,
+  "finished": "2027-01-02T10:13+00:00"
  },
  "badge": {
   "schemaVersion": 1,
